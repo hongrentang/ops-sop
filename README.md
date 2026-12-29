@@ -8,29 +8,29 @@
 
 | 目录 | 说明 |
 |---|---|
-| [OPS-日常值班与巡检](OPS-日常值班与巡检/README.md) | 值班、巡检、交接、应急组织、演练 |
-| [MON-监控与告警](MON-监控与告警/README.md) | 监控接入、告警配置、可观测性 |
-| [CHG-变更与发布](CHG-变更与发布/README.md) | 变更审批、发布、回滚、CI/CD |
-| [INC-故障应急与恢复](INC-故障应急与恢复/README.md) | 故障响应、定级、恢复、复盘 |
-| [OS-主机与操作系统](OS-主机与操作系统/README.md) | Linux 初始化、补丁、扩容、排查 |
-| [DB-数据库](DB-数据库/README.md) | MySQL 运维、备份、优化、大数据 |
-| [NET-网络运维](NET-网络运维/README.md) | 交换机、防火墙、负载均衡、域名、CDN |
-| [K8S-容器与云平台](K8S-容器与云平台/README.md) | K8s、云主机、迁移、云原生 |
-| [MID-中间件运维](MID-中间件运维/README.md) | Redis、MQ、ES、Nginx、网关 |
-| [SEC-安全运维](SEC-安全运维/README.md) | 堡垒机、漏洞、应急响应、合规 |
-| [BAK-备份与容灾](BAK-备份与容灾/README.md) | 备份策略、恢复演练、容灾切换 |
-| [PERF-性能与容量](PERF-性能与容量/README.md) | 压测、调优、容量规划、弹性伸缩 |
-| [AST-资产与配置管理](AST-资产与配置管理/README.md) | CMDB、硬件、存储、许可证 |
-| [COST-成本与容量](COST-成本与容量/README.md) | 容量规划、云成本优化 |
-| [DESK-办公IT与员工支持](DESK-办公IT与员工支持/README.md) | 办公网络、账号、终端、会议系统 |
-| [WIN-Windows与虚拟化](WIN-Windows与虚拟化/README.md) | Windows/AD、VMware、AI/GPU 集群 |
+| [OPS-日常值班与巡检](01-OPS-日常值班与巡检/README.md) | 值班、巡检、交接、应急组织、演练 |
+| [MON-监控与告警](02-MON-监控与告警/README.md) | 监控接入、告警配置、可观测性 |
+| [CHG-变更与发布](03-CHG-变更与发布/README.md) | 变更审批、发布、回滚、CI/CD |
+| [INC-故障应急与恢复](04-INC-故障应急与恢复/README.md) | 故障响应、定级、恢复、复盘 |
+| [OS-主机与操作系统](05-OS-主机与操作系统/README.md) | Linux 初始化、补丁、扩容、排查 |
+| [DB-数据库](06-DB-数据库/README.md) | MySQL 运维、备份、优化、大数据 |
+| [NET-网络运维](07-NET-网络运维/README.md) | 交换机、防火墙、负载均衡、域名、CDN |
+| [K8S-容器与云平台](08-K8S-容器与云平台/README.md) | K8s、云主机、迁移、云原生 |
+| [MID-中间件运维](09-MID-中间件运维/README.md) | Redis、MQ、ES、Nginx、网关 |
+| [SEC-安全运维](10-SEC-安全运维/README.md) | 堡垒机、漏洞、应急响应、合规 |
+| [BAK-备份与容灾](11-BAK-备份与容灾/README.md) | 备份策略、恢复演练、容灾切换 |
+| [PERF-性能与容量](12-PERF-性能与容量/README.md) | 压测、调优、容量规划、弹性伸缩 |
+| [AST-资产与配置管理](13-AST-资产与配置管理/README.md) | CMDB、硬件、存储、许可证 |
+| [COST-成本与容量](14-COST-成本与容量/README.md) | 容量规划、云成本优化 |
+| [DESK-办公IT与员工支持](15-DESK-办公IT与员工支持/README.md) | 办公网络、账号、终端、会议系统 |
+| [WIN-Windows与虚拟化](16-WIN-Windows与虚拟化/README.md) | Windows/AD、VMware、AI/GPU 集群 |
 
 ## 已发布文档
 
 | 编号 | 文档 | 类型 | 版本 |
 |---|---|---|---|
 | — | [00-SOP编制规范](00-SOP编制规范.md) | 规范 | v1.0 |
-| SOP-OPS-001 | [运维值班交接班](OPS-日常值班与巡检/SOP-OPS-001_运维值班交接班_v1.1.md) | 管理流程型 | v1.1 |
+| SOP-OPS-001 | [运维值班交接班](01-OPS-日常值班与巡检/SOP-OPS-001_运维值班交接班_v1.1.md) | 管理流程型 | v1.1 |
 
 ## 编写规范要点
 
