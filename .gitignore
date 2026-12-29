@@ -1,0 +1,6 @@
+# 审计与恢复等本地文件
+acl-recovery/
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
